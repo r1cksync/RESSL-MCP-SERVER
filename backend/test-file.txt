@@ -1,0 +1,11 @@
+Hello World!
+This is a test file for searching keywords.
+
+The word "hello" appears multiple times.
+HELLO in uppercase.
+Hello with capital H.
+
+Search for "test" and find this line.
+Another test line here.
+
+End of test file.

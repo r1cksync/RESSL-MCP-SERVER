@@ -1,0 +1,3 @@
+Task : MCP Server Development
+Build an MCP server.
+Implement a tool that searches for a specified keyword within a file.
